@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Kyunghun Kim"
 title_separator          : "-"
 name                     : &name "Kyunghun Kim"
-description              : &description "Research Engineer at Hanwha Techwin AI Lab."
+description              : &description "Advanced Researcher at NHN AI Center."
 url                      : https://godgang4885.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "GODGANG4885/GODGANG4885.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Kyunghun Kim"
   avatar           : "kkh.jpg"
-  bio              : "Research Engineer at Hanwha Techwin AI Lab."
+  bio              : "Advanced Researcher at NHN AI Center."
 #   location         : "Location"
   employer         :
 #   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.co.kr/citations?hl=ko&view_op=list_works&authuser=2&gmla=AJsN-F5VZtuC6rUvP6pMa20AhFZwGAbZZ98Z-UFMjXTkZ5CN-d8y-dSD-7vvDBUAgcmigatNBdEwXEbnZhVosfoweeuD3IirkYxwmzwDLc10XwllcWKg_FKGzyWal_ZOTBF01qlGXV6F&user=ZGJ693YAAAAJ"
-  email            : godgang@sogang.ac.kr
+  email            : godroma4885@gmail.com
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
