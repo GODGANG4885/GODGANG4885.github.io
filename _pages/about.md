@@ -41,6 +41,39 @@ Education
 **B.S. in Computer Science, Yonsei University** (Mar. 2012 – Aug. 2019)
 
 
+Projects
+======
+**Task analysis and advisory research using AI for human-factors knowledge** — Human Factors Lab, Seoul National University (Dec. 2021 – Jul. 2022)
+
+- Deep learning based driver task analysis, forward-gaze state classification, emotion classification, and emotion-based analysis of forward gaze
+
+**NAVER AI RUSH Challenge and internship** — NAVER (Jul. 2020 – Aug. 2020)
+
+- Improved AI models for real NAVER services; ranked 2nd among 300 applicants and placed in three tasks
+- NLP-based spam mail classification with imbalanced-data handling, multimodal review image classification, and a recommendation system based on music metadata
+
+**Camera–LiDAR calibration tool for vehicles** — ETRI (Jan. 2019 – Feb. 2019)
+
+- Automatic camera–LiDAR calibration tool using the reflection intensity of a chessboard; selected as the top performer among research trainees
+
+**Evacuation guidance system for stadium emergencies** — HUMANRIX (Sep. 2018 – Dec. 2018)
+
+- Congestion detection and real-time evacuation guidance using object detection and tracking, cross-validated in simulation and in a physical environment
+
+**3rd Public Big Data Analysis Contest** — Korea Data Agency (Jul. 2018 – Aug. 2018)
+
+- Commercial district recommendation system for small business founders, using PCA on Seoul floating-population data and SNS data collected by web crawling
+
+**Cryptocurrency system trading platform** — Finance club (Mar. 2018 – Jun. 2018)
+
+- Web platform and trading algorithms for cryptocurrency system trading, with exchange API integration and rule-based execution
+
+**Industry-academic projects (Sogang University, Sep. 2019 – Aug. 2021)**
+
+- Abnormal behavior detection for smart street lighting based on multi-object tracking (funded by the Ministry of the Interior and Safety): real-time multi-object detection and tracking on embedded devices with a Kalman filter and YOLO, with frame sampling (30 fps → 10 fps) and cross-frame similarity matching; loitering detection from trajectories and zone entry/exit counts, and fall detection from abrupt changes in bounding-box aspect ratio
+- Low-distortion image extension for stretchable displays (funded by the National Research Foundation of Korea): GAN-based image restoration and outpainting
+
+
 Publications
 ======
 (\* equal contribution)
@@ -88,27 +121,32 @@ Korean patents: 10 filed, 5 registered.
 
 Awards
 ======
-3rd Place, 2nd Quant System Trading Competition (Lifeup x Glife) - 2026
+3rd Place, 2nd Quant System Trading Competition (Lifeup x Glife) - Aug. – Oct. 2026
 
-3rd Place, 1st Quant System Trading Competition (Lifeup x Glife) - 2026
+3rd Place, 1st Quant System Trading Competition (Lifeup x Glife) - Apr. – May 2026
 
 Naver AI RUSH 2020, Ranked 2nd in the 'Spam Mail Classification' problem in the natural language processing field, 2nd in the 'Sound Source Classification' problem in the image and text processing field, and 3rd in the 'Naver Shopping review image automatic tagging' problem in the image processing field [Article](http://ee.sogang.ac.kr/kor/community/notice01.php?m=v&idx=123)
+
+Top performance evaluation among research trainees, ETRI - 2019
 
 The grand prize, Yonsei learning group contest - 2017
 
 
 Scholarship
 ======
-Scholarship for the next generation of research - 2020
+Scholarship for the next generation of research (University Innovation Support Project; awarded for research achievement in the 2nd semester of 2020) - Dec. 2020
 
 Academic Excellence Scholarship - 2017
 
 
 Activities
 ======
+- PRML and paper reading study group (PAGE) (Oct. 2021 – 2025)
+- Instructor, in-house course on diffusion models, NHN (Nov. 2024 – Dec. 2024)
+- Advisor and contributor, webtoon colorization generative model, studiom (Jan. 2024 – Aug. 2024)
 - Reviewer, IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2021, 2022, 2023)
-- Instructor, in-house course on diffusion models, NHN (2024)
-- Advisor, webtoon colorization generative model, studiom (2024)
-- Invited lecturer on AI and big data, University of Seoul (2022); lecturer on AI and deep learning, Chungbuk National University (2022)
-- Instructor, online course on GAN theory and practice, Letuin (2022)
-- ML advisory member, Human Factors Lab, Seoul National University (2021 – 2022)
+- Invited lecturer, AI and big data career lecture, University of Seoul (Jul. 2022)
+- ML advisory member, Human Factors Lab, Seoul National University (Dec. 2021 – Jul. 2022)
+- Lecturer, AI and deep learning, Chungbuk National University (Apr. 2022)
+- Instructor, online course on GAN theory and practice, Letuin (Jan. 2022 – Feb. 2022)
+- Teaching assistant, image processing fundamentals course (edge detection, image compression, morphology in Python), LG Display (Jul. 2021)
